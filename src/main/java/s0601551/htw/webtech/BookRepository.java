@@ -2,5 +2,5 @@ package s0601551.htw.webtech;
 
 import org.springframework.data.jpa.repository.JpaRepository;
 
-    public interface ItemRepository extends JpaRepository<Item, Long> {
-    }
+public interface BookRepository extends JpaRepository<Book, Long> {
+}
